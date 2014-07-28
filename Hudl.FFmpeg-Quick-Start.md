@@ -1,12 +1,10 @@
-[<-- Home](https://github.com/hudl/HudlFFmpeg)
-
 ## Installation & Setup
 
 Installation is fairly minimal - just grab Hudl.FFmpeg from NuGet (www.nuget.org) using your Package Manager GUI or Console.
 
 ### Configuration
 
-Configuration is non-trivial, Hudl.FFmpeg sits on top of whatever version of FFmpeg you choose to run. This means that all you have to do is let Hudl.FFmpeg know where it is. Just place this in your application startup, or before you create any FFmpeg commands. 
+Configuration is trivial, Hudl.FFmpeg sits on top of whatever version of FFmpeg you choose to run. This means that all you have to do is let Hudl.FFmpeg know where it is. Just place this in your application startup, or before you create any FFmpeg commands. 
 
 ```csharp
 using Hudl.FFmpeg;
@@ -20,11 +18,11 @@ var FFprobePath = "c:/foo/FFprobe.exe";
 ResourceManagement.CommandConfiguration = CommandConfiguration.Create(outputPath, FFmpegPath, FFprobePath);
 ```
 
-View the full [API Documentation](doc/api.md) to see all configurable values. 
+View the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API) to see all configurable values. 
 
 ## Creating Your First Command
 
-*All code snippets are done using the Hudl.FFmpeg Sugar syntax, for more information on Hudl.FFmpeg Sugar go [here](doc/sugar.md)* 
+*All code snippets are done using the Hudl.FFmpeg Sugar syntax, for more information on Hudl.FFmpeg Sugar go [here](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-Sugar-Syntax)* 
 
 ### Creating The CommandFactory
 
@@ -43,10 +41,10 @@ var commandFactory = CommandFactory.Create();
 
 The CommandFactory sorts all FFmpeg commands into two different types of rendered output: 
 
-* Resource, which is output you intend on using as temporary inputs in other commands. 
+* Resource, which is output you intend on using as temporary inputs in other commands. These inputs are removed after render has completed.
 * Output, which is output you intend on keeping around. 
 
-To learn more about these command types, view the full [API Documentation](doc/api.md).
+To learn more about these command types, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 To create a new command and add it to the factory using Hudl.FFmpeg Sugar 
 
@@ -56,7 +54,7 @@ var command = commandFactory.CreateOutputCommand();
 
 ### Resource Types 
 
-If is important to know that Hudl.FFmpeg input resources work on static file classes. We do this so that we can restrict and manage the correct settings and filters to use by stream types (video, image, audio). So each file extension would equate to a object type. The *.mp4* file extension, when specified, would be loaded into an ```Mp4``` object. 
+It is important to know that Hudl.FFmpeg input resources work on static file classes. We do this so that we can restrict and manage the correct settings and filters to use by stream types (video, image, audio). So each file extension would equate to an object type. The *.mp4* file extension, when specified, would be loaded into an ```Mp4``` object. 
 
 Hudl.FFmpeg loads its resource types by searching for all instances of ```IContainer``` implementations. It is also smart enough to search your applications for any custom ```IContainer```s that you have created. Creating these objects are done for you automatically everytime that you specify a file type string. For example, one way to load a resource in Hudl.FFmpeg is 
 
@@ -64,7 +62,7 @@ Hudl.FFmpeg loads its resource types by searching for all instances of ```IConta
 var foo = Resource.From("c:\foo\bar.mp4");
 ```
 
-To learn more about these resource types, view the full [API Documentation](doc/api.md).
+To learn more about these resource types, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 ### Adding Inputs
 
@@ -79,7 +77,7 @@ var foo = command.WithInput<VideoStream>("C:\foo\bar-1.mp4")
                  .WithInput<VideoStream>("C:\foo\bar-2.mp4");
 ```
 
-To learn more about adding inputs to FFmpeg commands, view the full [API Documentation](doc/api.md).
+To learn more about adding inputs to FFmpeg commands, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 ### Adding Filters
 
@@ -103,13 +101,13 @@ var filterchain = Filterchain.FilterTo<VideoStream>(new Concat());
 var bar = foo.Filter(filterchain);
 ```
 
-To learn more about filters, filterchains, and filtergraphs, view the full [API Documentation](doc/api.md).
+To learn more about filters, filterchains, and filtergraphs, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 ### Mapping Output & Adding Settings
 
 After adding inputs and fiters now it is time to declare an output object. Outputs are created by mapping the stream references in your CommandStage object to a file. This is done using the ```.MapTo<>()``` Sugar extension.
 
-Adding settings is done along side of creating outputs, Each output defined can contain SettingsCollection which is a collection of input or output settings such as codec, frame rate, sample rate, etc.. These Settings 
+Adding settings is done along side of creating outputs, Each output defined can contain a SettingsCollection which is a collection of input or output settings such as codec, frame rate, sample rate, etc.. These settings tell FFmpeg how to render the file.
 
 ```csharp
 using Hudl.FFmpeg.Sugar; 
@@ -124,7 +122,7 @@ var settings = SettingsCollection.ForOutput(new CodecVideo("libx264"));
 var output = bar.MapTo<Mp4>("c:\foo\bar-3.mp4", settings); 
 ``` 
 
-To learn more about outputs, and settings, view the full [API Documentation](doc/api.md).
+To learn more about outputs, and settings, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 ### Rendering Files
 
@@ -156,7 +154,7 @@ commandFactory.CreateOutputCommand()
               .WithInput<VideoStream>("c:\foo\bar-1.mp4")
               .WithInput<VideoStream>("c:\foo\bar-2.mp4")
               .Filter(filterchain)
-              .MapTo<Mp4>("c:\foo\bar-3.mp4"); 
+              .MapTo<Mp4>("c:\foo\bar-3.mp4", outputSettings); 
 
 commandFactory.Render(); 
 ```
