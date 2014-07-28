@@ -1,10 +1,8 @@
-[<-- Home](https://github.com/hudl/HudlFFmpeg)
-
 ## Hudl.FFmpeg Sugar Syntax
 
-The Hudl.FFmpeg sugar syntax is a library that extends the base functionality of Hudl.FFmpeg to make it even easier to use. Using the ```Hudl.FFmpeg.Sugar``` namespace add functionality to the base objects, allowing developers to interact with Hudl.FFmpeg in as few of lines as possible. 
+The Hudl.FFmpeg sugar syntax is a library that extends the base functionality of Hudl.FFmpeg to make it even easier to use. Using the ```Hudl.FFmpeg.Sugar``` namespace extends the functionality of the base objects, allowing developers to interact with Hudl.FFmpeg in as few of lines as possible. 
 
-The Sugar syntax is written in a builder based fashion, similar to LINQ. Sugar allowes you to 
+The Sugar syntax is written in a builder based fashion, similar to LINQ. Sugar allows you to 
 
 * Create new FFmpeg commands.
 * Select and modify media streams. 
@@ -178,7 +176,7 @@ For more information on filterchains, view the full [API Documentation](doc/api.
 
 ### Creating Output
 
-After adding all inputs and/or filters to the command, odds are you are going to want to create and output. Using the sugar Syntax all you have to do is use the ```.MapTo<T>()``` or ```To<T>``` constructs. The difference in these constructs is that ```To<T>``` will create the output file without Mapping the streams. The ```MapTo<T>``` construct will create the output file and Map all streams in the ```CommandStage``` object. 
+After adding all inputs and/or filters to the command, odds are you are going to want to create an output. Using the sugar Syntax all you have to do is use the ```.MapTo<T>()``` or ```To<T>``` constructs. The difference in these constructs is that ```To<T>``` will create the output file without Mapping the streams. The ```MapTo<T>``` construct will create the output file and Map all streams in the ```CommandStage``` object. 
 
 ```csharp
 //foo3 contains the following:
