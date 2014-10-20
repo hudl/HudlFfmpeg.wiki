@@ -10,6 +10,7 @@ Hudl.FFmpeg is built to work as a compliment to FFmpeg for all .NET applications
 
 ### Table of Contents
 
+[Version History](https://github.com/hudl/HudlFfmpeg/wiki/Version-History) 
 
 [Getting Started](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-Quick-Start)
 
