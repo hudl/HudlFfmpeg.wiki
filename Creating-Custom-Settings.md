@@ -29,7 +29,7 @@ public class CodecVideo : ISetting
 
 ### ForStream Attribute
 
-```ForStream``` is a class-level attribute used to tell Hudl.FFmpeg what kinds of streams the setting supports. This is done by passing the ```Type``` of stream to expect.  For example if I was to implement an audio only filter, such as ```c:a```, I would write ```[ForStream(typeof(AudioStream)]```. You may use multiple attributes if your setting supports both ```VideoStream```s and ```AudioStream```s. 
+```ForStream``` is a class-level attribute used to tell Hudl.FFmpeg what kinds of streams the setting supports. This is done by passing the ```Type``` of stream to expect.  For example if I was to implement an audio only setting, such as ```c:a```, I would write ```[ForStream(typeof(AudioStream)]```. You may use multiple attributes if your setting supports both ```VideoStream```s and ```AudioStream```s. 
 
 |Parameter   |Type   |Description   | 
 |---|---|---|
