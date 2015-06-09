@@ -1,3 +1,14 @@
-**Version 2.1.0.0** - 10/20/2014
+**Version 3.0.0** - 6/08/2015
+* New Project Structure 
+ - Hudl.FFmpeg
+ - Hudl.FFprobe
+ - Hudl.FFmpeg.Core
+* Improved Custom Settings Serialization
+* Improved Custom Filters Serialization
+* Improved Hudl.FFprobe Serializer
+* Issue https://github.com/hudl/HudlFfmpeg/issues/15
+* Support for Filters without input streams (nullsrc, aevalsrc, etc)
+
+**Version 2.1.0** - 10/20/2014
 * Made the ```ForStream``` attribute public to allow custom settings and filters.
 * Made the ```ContainsStream``` attribute public to allow custom settings and filters.
