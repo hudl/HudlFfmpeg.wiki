@@ -18,6 +18,6 @@ Hudl.FFmpeg is built to work as a compliment to FFmpeg for all .NET applications
 
 [Hudl.FFmpeg Sugar Syntax](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-Sugar-Syntax)
 
-[API Documentation (Comming soon)](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API)
+[Creating Custom Filters](https://github.com/hudl/HudlFfmpeg/wiki/Creating-Custom-Filters)
 
-[Extending Hudl.FFmpeg (Comming soon)](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-Extension)
+[Creating Custom Settings](https://github.com/hudl/HudlFfmpeg/wiki/Creating-Custom-Settings)
