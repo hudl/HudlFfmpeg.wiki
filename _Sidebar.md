@@ -7,3 +7,6 @@
 
 [Hudl.FFmpeg Sugar Syntax](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-Sugar-Syntax)
 
+[Creating Custom Filters](https://github.com/hudl/HudlFfmpeg/wiki/Creating-Custom-Filters)
+
+[Creating Custom Settings](https://github.com/hudl/HudlFfmpeg/wiki/Creating-Custom-Settings)
