@@ -1,3 +1,8 @@
+**Version 3.3.0** - 7/1/2015
+* Added ```ASetPts`` and ```ATrim``` filters
+* Fixed a bug with streamless filter chains 
+* Added new ```.Filter()``` to the Sugar syntax to make adding inpu streamless filters like ``aevalsrc``` easier
+
 **Version 3.2.0** - 6/17/2015
 * Fix for issue where serialization of settings was not including necessary whitespace.
 
