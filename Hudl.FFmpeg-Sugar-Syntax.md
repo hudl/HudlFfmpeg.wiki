@@ -28,7 +28,6 @@ var foo = Resource.From("c:\foo\bar.mp4").LoadMetadata();
 var bar = foo.Streams.OfType<VideoStream>()[0].Info;
 ```
 
-For more information on streams and metadata, view the full [API Documentation](doc/api.md).
 
 ### Working with CommandStage
 
@@ -53,7 +52,6 @@ var foo = comand.Select<VideoStream>(0)
 
 Now that these streams are selected, you can add filterchains and create output files from the selected streams.
 
-For more information on streams, view the full [API Documentation](doc/api.md).
 
 ### Adding Inputs
 
@@ -98,7 +96,6 @@ var foo2 = command.WithInput<VideoStream>("c:\foo\bar-2.mp4")
 // - stream #2:video   -> c:\foo\bar-4.mp4
 ```
 
-For more information on streams, view the full [API Documentation](doc/api.md).
 
 ### Selecting Video Streams
 
@@ -137,7 +134,6 @@ var foo4 = command.SelectAll();
 // - stream #2:video   -> c:\foo\bar-3.mp4
 ```
 
-For more information on streams, view the full [API Documentation](doc/api.md).
 
 ### Adding Filters 
 
@@ -172,7 +168,6 @@ var foo3 = foo.FilterEach(filterchain1)
               .Filter(filterchain2);
 ```
 
-For more information on filterchains, view the full [API Documentation](doc/api.md).
 
 ### Creating Output
 
@@ -207,4 +202,3 @@ var settings = SettingsCollection.ForOutput(new CodecVideo("libx264"));
 foo3.To<Mp4>("c:\foo\bar.mp4", settings);
 ```
 
-For more information on outputs, view the full [API Documentation](doc/api.md). 
