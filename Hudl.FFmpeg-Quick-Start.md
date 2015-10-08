@@ -18,7 +18,6 @@ var FFprobePath = "c:/foo/FFprobe.exe";
 ResourceManagement.CommandConfiguration = CommandConfiguration.Create(outputPath, FFmpegPath, FFprobePath);
 ```
 
-View the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API) to see all configurable values. 
 
 ## Creating Your First Command
 
