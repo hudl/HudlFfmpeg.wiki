@@ -21,7 +21,6 @@ Hudl.FFmpeg Filtergraph hierarchy:
       -> List<IFilter>
 ```
 
-For more information on constructing filterchains, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 ### Settings
 
@@ -38,7 +37,6 @@ Hudl.FFmpeg Settings hierarchy:
 
 For more information on creating custom settings, view our [Extending Hudl.FFmpeg](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-Extensions) documentation.
 
-For more information on constructing settings collections, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 ### Inputs
 
@@ -58,7 +56,6 @@ Hudl.FFmpeg Input heirarchy:
 
 For more information on creating custom containers, view our [Extending Hudl.FFmpeg](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-Extensions) documentation.
 
-For more information on inputs and containers, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 ### Outputs
 
@@ -76,4 +73,3 @@ Hudl.FFmpeg Output heirarchy:
       -> AudioStream
 ```
 
-For more information on outputs and containers, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
