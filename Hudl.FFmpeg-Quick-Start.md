@@ -43,7 +43,6 @@ The CommandFactory sorts all FFmpeg commands into two different types of rendere
 * Resource, which is output you intend on using as temporary inputs in other commands. These inputs are removed after render has completed.
 * Output, which is output you intend on keeping around. 
 
-To learn more about these command types, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 To create a new command and add it to the factory using Hudl.FFmpeg Sugar 
 
@@ -61,7 +60,6 @@ Hudl.FFmpeg loads its resource types by searching for all instances of ```IConta
 var foo = Resource.From("c:\foo\bar.mp4");
 ```
 
-To learn more about these resource types, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 ### Adding Inputs
 
@@ -76,7 +74,6 @@ var foo = command.WithInput<VideoStream>("C:\foo\bar-1.mp4")
                  .WithInput<VideoStream>("C:\foo\bar-2.mp4");
 ```
 
-To learn more about adding inputs to FFmpeg commands, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 ### Adding Filters
 
@@ -100,7 +97,6 @@ var filterchain = Filterchain.FilterTo<VideoStream>(new Concat());
 var bar = foo.Filter(filterchain);
 ```
 
-To learn more about filters, filterchains, and filtergraphs, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 ### Mapping Output & Adding Settings
 
@@ -121,7 +117,6 @@ var settings = SettingsCollection.ForOutput(new CodecVideo("libx264"));
 var output = bar.MapTo<Mp4>("c:\foo\bar-3.mp4", settings); 
 ``` 
 
-To learn more about outputs, and settings, view the full [API Documentation](https://github.com/hudl/HudlFfmpeg/wiki/Hudl.FFmpeg-API).
 
 ### Rendering Files
 
