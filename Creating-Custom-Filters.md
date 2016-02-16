@@ -36,7 +36,7 @@ public class SetDar : IFilter
 
 #### Example
 ```
-[ForStream(typeof(VideoStream)]
+[ForStream(Type=typeof(VideoStream)]
 public class SetDar : IFilter
   ...
 ```
