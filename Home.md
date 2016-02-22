@@ -8,6 +8,9 @@ Extendable C# transcoding framework, built on top of FFmpeg. Hudl.FFmpeg helps y
 
 Hudl.FFmpeg is built to work as a compliment to FFmpeg for all .NET applications. Its simplified syntax aids in building complex FFmpeg commands. 
 
+### Coming soon
+Hudl.FFmpeg for .NET Core, With plans to release by beginning of April 2016. 
+
 ### Table of Contents
 
 [Version History](https://github.com/hudl/HudlFfmpeg/wiki/Version-History) 
