@@ -1,3 +1,7 @@
+**Version 3.4.0** - 2/23/2016
+* Added new samples 
+* Fixed numerous bugs
+
 **Version 3.3.0** - 7/1/2015
 * Added ```ASetPts`` and ```ATrim``` filters
 * Fixed a bug with streamless filter chains 
