@@ -1,3 +1,7 @@
+**Version 4.0.0** - 1/9/2017
+* Implemented timeout and process monitoring 
+* Changed base interfaces to allow timeout and output log retention length
+
 **Version 3.4.0** - 2/23/2016
 * Added new samples 
 * Fixed numerous bugs
